@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Melón Conecta: demo en línea de planificación de despachos de hormigón entre Melón y sus clientes.">
+<title>Melón Conecta – Demo</title>
+<base target="_top">
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<!-- Demo: simula Google Sheets / Apps Script en el navegador y ejecuta el servidor (Code.gs) localmente -->
+<script src="js/gas-simulado.js"></script>
+<script src="js/servidor.js"></script>
+<script src="js/demo.js"></script>
+</head>
+<body data-obra="">
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <div class="logo">M</div>
+      <div><b>MELÓN CONECTA</b><small>Planificamos juntos. Construimos mejor.</small></div>
+    </div>
+    <div id="topRight"></div>
+  </div>
+</header>
+<div class="demo-bar">
+  <div class="wrap">
+    <span><b>Demo en línea</b> · datos ficticios que se guardan solo en este navegador · Melón: contraseña <b>melon2026</b> · Cliente: código <b>DEMO01</b>, contraseña <b>demo2026</b></span>
+    <button type="button" id="btnReiniciarDemo">Reiniciar demo</button>
+  </div>
+</div>
+<main class="wrap" id="app"><div class="center muted">Cargando…</div></main>
+<div id="busy" class="hidden"><div id="busyMsg">Cargando…</div></div>
+<div id="toast"></div>
+<div id="modal" class="modal hidden"><div class="modal-box" id="modalBox"></div></div>
+<script src="js/app.js"></script>
+</body>
+</html>
